@@ -4,8 +4,6 @@
 [![PhD thesis](https://img.shields.io/badge/PhD_thesis-read-8A2BE2?style=flat-square&logo=latex&logoColor=white)](https://github.com/mmajewsk/phd_thesis_mmajewski)
 [![Consulting](https://img.shields.io/badge/consulting-available-2EA44F?style=flat-square)](https://www.linkedin.com/in/mwmajewsk/)
 
-<a href="https://github.com/mmajewsk/Tonic"><img src="https://i.imgur.com/HAA9xJo.gif" alt="Tonic, my autonomous vehicle, driving itself" width="320" align="right" /></a>
-
 AI/ML researcher, educator and physicist based in Kraków.
 I work where machine learning meets high energy physics, computer vision, LLMs and AI security, and I teach at AGH.
 
@@ -22,8 +20,6 @@ I work where machine learning meets high energy physics, computer vision, LLMs a
 - **LLMs & AI security**: building LLM-based systems, red-teaming them for vulnerabilities, and adversarial attacks on ML models
 - **ML & computer vision**: research and consulting
 - **Teaching**: "Python in the Enterprise" at AGH ([student projects](https://github.com/mmajewsk/PythonInTheEnterprise-Projects)), plus talks and workshops
-
-<br clear="right" />
 
 #### 🔭 Selected work
 
